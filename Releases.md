@@ -1,1 +1,0 @@
-Current release: [gwtmockito-1.0.0.jar](https://github.com/google/gwtmockito/wiki/jars/gwtmockito-1.0.0.jar)
